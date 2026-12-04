@@ -43,6 +43,21 @@ This is the canonical Sileo source. Older v19/v18 packages remain in the
 private recovery archive. Installation or upgrade of version 1.2 on a phone
 and reboot persistence still need device testing.
 
+### Mail images with AntiDarkSword
+
+If email images disappear in Apple Mail while AntiDarkSword is enabled, open
+**Settings → AntiDarkSword → Current Preset Rules → Mail** and turn off
+**Block Remote Content** for Mail. Tap **Save**, apply the prompted respring,
+then open a fresh email with **Hide IP Address** enabled in Mail.
+
+If the Mail switch is locked on, check **Advanced Options → Global Rules →
+Block Remote Content** in AntiDarkSword. The global rule overrides the Mail
+setting.
+
+This workaround was confirmed on iOS 17.0 with Dopamine RootHide. Allowing
+remote content for Mail lets it fetch external resources while other
+AntiDarkSword mitigations still apply.
+
 ### Historical installer notes
 
 [Original pre-1.x installer changelogs](docs/zgta-v-changelog-archive.md) are preserved separately from current product versions.
